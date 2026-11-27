@@ -67,8 +67,6 @@ def pic_drone(d, cx, cy):
     for sx, sy in ((-70, -24), (70, -24), (-70, 24), (70, 24)):
         d.line([cx - 34, cy, cx + sx, cy + sy], fill=INK, width=5)
         d.ellipse([cx + sx - 22, cy + sy - 4, cx + sx + 22, cy + sy + 4], fill=INK)
-    d.line([cx - 84, cy - 30, cx - 58, cy - 30], fill=INK, width=4)
-    d.line([cx - 84, cy - 18, cx - 64, cy - 18], fill=INK, width=4)
 
 
 def pic_scale(d, cx, cy):
