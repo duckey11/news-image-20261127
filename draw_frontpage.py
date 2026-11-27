@@ -123,7 +123,7 @@ PANELS = [
     ("DRONE STRIKE KILLS TWO IN KUWAIT",
      "Two Italian workers dead; Iran denies blame.",
      pic_drone),
-    ("GAZA: 10 KILLED AS HAMAS WEIGHS REPLY",
+    ("GAZA: 10 KILLED AS HAMAS MULLS REPLY",
      "Israel strike kills 10; Hamas considers response.",
      pic_scale),
     ("THANKSGIVING STORMS BATTER THE US",
